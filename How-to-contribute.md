@@ -25,3 +25,22 @@ There are standards that are expected to be followed when contributing to Todo. 
 * Low degree of code duplication
 * Low degree of coupling
 * High degree of cohesion
+
+
+
+
+# How to contribute
+
+If you want to contribute to our project, there are a few key principles to keep in mind. First of all, for those who don't know how, we'll go through how you actually contribute to a project like this one.   
+1. Make a clone of the repository (explained in both front, and backend guides).
+2. Write your suggested change
+3. Submit a pull request to our experimental branch.
+4. At least two people must accept your changes. If any questions or comments are raised, then the request must be fixed before being added to the main repo. 
+5. That's it! Thank you very much for your contribution. 
+
+## Coding Standards
+
+To make sure every submission to the project is somewhat similar, there are a few standards that must be abided by. 
+* Use some sort of JSLint. We recommend Prettier. 
+* 
+

@@ -28,4 +28,4 @@ This is everything you need to do if you want to run the application. If you how
 
 ## More info
 
-If you run the code in FrontendOnly, you are supposed to get the frontend without the dependencies to the backend for data. (Warning; this is a really early build, and some functions does not work properly). Since data is not really stored anywhere, it will delete items early and frequently.
+If you run the code in FrontendOnly, you are supposed to get the frontend without the dependencies to the backend for data. (Warning: Keep in mind that this is a really early build, and some functions does not work properly). Since data is not really stored anywhere, it will delete items early and frequently.

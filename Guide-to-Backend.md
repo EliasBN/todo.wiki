@@ -30,10 +30,11 @@ Prerequisites:
     This will create a table which contains each todoitem, residing in the different lists.  
       `$ sequelize model:create --name TodoItem --attributes content:string,complete:boolean`
        
-       If installing this on a windows pc you may have to add sequalize to your PATH enviroment variable. See this guide: https://medium.com/@jzioria/how-i-fixed-my-sequelize-command-not-found-error-e3ec651b3abc?fbclid=IwAR17vDmm3NqhOc57UfRYwCVI1VKI37bhbi8C_q0mNWNczTIMtT2k-afTZHM   
+
+If installing this on a windows pc you may have to add sequalize to your PATH enviroment variable. See this guide: https://medium.com/@jzioria/how-i-fixed-my-sequelize-command-not-found-error-e3ec651b3abc?fbclid=IwAR17vDmm3NqhOc57UfRYwCVI1VKI37bhbi8C_q0mNWNczTIMtT2k-afTZHM   
               
 
-3. Setup database connection
+4. Setup database connection
    Navigate to config.json in server/config. Add your db-login. You may want to add this file to your .gitignore to avoid any potential data-leaks.
 
 Example:

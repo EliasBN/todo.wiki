@@ -2,7 +2,6 @@
 
 ## Getting Started
 
-Prerequisites: 
 If you have your own backend you are ofcourse free to use that, but for simplicity we have also chosen to include an example in this repository. This may be subject to change if the project grows, where we would then make the entire repo about the frontend and rather make a seperate page for the backend. Since these two are supposed to be independant of eachother we have chosen to also write two seperate guides on how they work, and how to get started with them. There are however some things that you will need for both applications, regardless of which one you choose to work with.
 
 These are [Git](https://git-scm.com/downloads) which handles everything related to the exchange and improvement of code and ideas,

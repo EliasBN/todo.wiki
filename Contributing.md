@@ -1,4 +1,4 @@
-This part of the wiki describes how to contribute to this project and what standards should be followed. Changes or suggestions should be uploaded to their respective branch and will be evaluated before being implemented. It's expected that you've already read Getting Started. 
+This part of the wiki describes how to contribute to this project and what standards should be followed. Changes or suggestions should be uploaded to their respective branch and will be evaluated before being implemented. It's expected that you've already read [Getting Started](https://github.com/EliasBN/todo/wiki). 
 
 
 # How to contribute

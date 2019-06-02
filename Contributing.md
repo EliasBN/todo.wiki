@@ -24,7 +24,7 @@ There are also some general standards that everyone should always keep in mind
 
 
 ## Branches explained
-In this repository there are different type of branches:
+In this repository there are different types of branches. The main ones are:
 1. Master branch
 2. Development branch
 3. Experimental branch

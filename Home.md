@@ -17,3 +17,5 @@ Once a pull-request is accepted the new feature will live on the experimental br
 If you want to learn more about the React frontend application then you can visit [frontend](https://github.com/EliasBN/todo/wiki/Guide-to-Frontend)
 
 If you want to learn more about the Node.js and express application then you can visit [backend](https://github.com/EliasBN/todo/wiki/Guide-to-Backend)
+
+If you want to learn how to contribute visit [contributing](https://github.com/EliasBN/todo/wiki/Contributing)

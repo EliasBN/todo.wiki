@@ -20,7 +20,7 @@ This is everything you need to do if you want to run the application. If you how
 
 ## What it looks like
 
-![](https://gyazo.com/d6fdb6d0a3f85445d4fec562e2b3ace9)
+![](https://i.gyazo.com/d6fdb6d0a3f85445d4fec562e2b3ace9.png)
 
 ## More info
 

@@ -13,8 +13,8 @@ To ensure good quality there are some precautions that we take when it comes to 
 
 Once a pull-request is accepted the new feature will live on the experimental branch. Here we will do more testing and possible polishing, before moving it on to the development branch where most of the decent, working code will be located. The master branch will only be used to store things we consider "release" ready.
 
-If you want to learn more about the React frontend application then you can visit [frontend](https://github.com/EliasBN/todo/wiki/Guide-to-Frontend)
+If you want to learn more about the React frontend application then you can visit [frontend](https://github.com/EliasBN/todo/wiki/Guide-to-Frontend).
 
-If you want to learn more about the Node.js and express application then you can visit [backend](https://github.com/EliasBN/todo/wiki/Guide-to-Backend)
+If you want to learn more about the Node.js and express application then you can visit [backend](https://github.com/EliasBN/todo/wiki/Guide-to-Backend).
 
-If you want to learn how to contribute visit [contributing](https://github.com/EliasBN/todo/wiki/Contributing)
+If you want to learn how to contribute visit [contributing](https://github.com/EliasBN/todo/wiki/Contributing).

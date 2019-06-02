@@ -83,10 +83,10 @@ Sequalize is a Node.js object-relational mapping tool (ORM) that we use to commu
 
 ## Express
 
-Express is a node.js web framework. It helps us manage the routes used to access our data, and serves as the "backbone" of our Rest-api.
+Express is a Node.js web framework. It helps us manage the routes used to access our data, and serves as the "backbone" of our Rest-API.
 
 ## PostgreSQL
 
 Since our project is supposed to be entirely open-source we have chosen to use PostgreSQL for our backend. You can download this from: https://www.postgresql.org/download/
-We connect to the database by using sequalize, and a json file with all the database login info. This is called config.json and is placed in a folder called conig inside the server folder. Make sure that this is then added to your .gitignore so you don't share personal information.
+We connect to the database by using Sequalize, and a JSON file with all the database login info. This is called config.json and is placed in a folder called conig inside the server folder. Make sure that this is then added to your .gitignore so you don't share personal information.
 

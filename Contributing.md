@@ -1,19 +1,5 @@
 This part of the wiki describes how to contribute to this project and what standards should be followed. Changes or suggestions should be uploaded to their respective branch and will be evaluated before being implemented. It's expected that you've already read Getting Started. 
 
-# Branch
-In this repository there are different type of branches:
-1. Master branch
-2. Development branch
-3. Frontend branch
-
-The master branch contains the main build of the current system, and is supposed to always be in working order.
-
-The development branch is the branch where new features and experimental builds are pushed/pulled towards. 
-
-The frontend branch is a whole other branch that is supposed to only contain the current master branch version of a frontend.  So that one could make another version of the todo-list with another backend.
-
-
-
 
 # How to contribute
 
@@ -35,4 +21,23 @@ There are also some general standards that everyone should always keep in mind
 * Low degree of code duplication
 * Low degree of coupling
 * High degree of cohesion
+
+
+## Branches explained
+In this repository there are different type of branches:
+1. Master branch
+2. Development branch
+3. Experimental branch
+4. Frontend branch
+
+The master branch contains the main build of the current system, and is supposed to always be in working order.
+
+The development branch is the branch where properly tested features from the experimental branch is moved. These should be in working order.
+
+The experimental branch is where new features that are not properly tested are added. These can be more volatile, and are kept in the experimental branch as a safe-guard. It is not before these are properly tested and reviewed that they get moved to development.
+
+The frontend branch is a whole other branch that is supposed to only contain the current master branch version of a frontend.  So that one could make another version of the todo-list with another backend. This would become obsolute in the event that we move the two different applications to two different repos. 
+
+
+
 

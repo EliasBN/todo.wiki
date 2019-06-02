@@ -11,8 +11,6 @@ Prerequisites:
 `$ git clone git@github.com:EliasBN/todo.git` with SSH  
 `$ git clone https://github.com/EliasBN/todo.git` with HTTPS
 
---possible git pull origin experimental/development
-
 2. Install dependencies with npm install
    navigate to the cloned directory using the command-line. Then run  
    `$ npm install`
@@ -22,7 +20,7 @@ Prerequisites:
 
     Create a database  
       `$ createdb todos-dev` 
-      PS: If using a windows pc you may have problems with the standard user being case sensitive. Log into postgres with psql -U postgres, then check users using the \du command. Make sure that the user matches the user in the supposed error message (if the command does not work). Also remember that your role should have CREATEDB priv, and 
+      PS: If using a windows pc you may have problems with the standard user being case sensitive. Log into postgres with psql -U postgres, then check users using the \du command. Make sure that the user matches the user in the supposed error message (if the command does not work). Also remember that your role should have CREATEDB priv.
 
 
     This will create the table containing the different lists.  

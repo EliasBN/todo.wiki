@@ -9,7 +9,7 @@ Only gets pushed to from the development branch when everything is working prope
 
 
 # Software: 
-Visual Studio Code with prettier for code structure. 
+[Visual Studio Code](https://code.visualstudio.com/) with prettier for code structure. 
 
 Postgres for backend-database. (You may use whatever of your own choosing)
 

@@ -89,11 +89,3 @@ Express is a node.js web framework. It helps us manage the routes used to access
 Since our project is supposed to be entirely open-source we have chosen to use PostgreSQL for our backend. You can download this from: https://www.postgresql.org/download/
 We connect to the database by using sequalize, and a json file with all the database login info. This is called config.json and is placed in a folder called conig inside the server folder. Make sure that this is then added to your .gitignore so you don't share personal information.
 
-## Other Software
-
-While software mentioned here is not mandatory, it can be a good starting point for those who are inexperienced. 
-
-### Visual Studio Code
-
-You can of course use whatever IDE you want, but for our development we prefer using Visual Studio Code with the Prettier Extension installed. This keeeps all the code formatted the same, wich helps ensure code that is easy to read, even when written by new developers. Other than this there are some other standards that we try to keep. There are:
-

@@ -10,7 +10,7 @@ If you want to contribute to our project, there are a few key principles to keep
 4. At least two people must accept your changes. If any questions or comments are raised, then the request must be fixed before being added to the main repo. 
 5. That's it! Thank you very much for your contribution. 
 
-## Coding Standards
+## Standards
 
 To make sure every submission to the project is somewhat similar, there are a few standards that must be abided by. 
 * Use some sort of JSLint. We recommend Prettier. 
@@ -21,6 +21,7 @@ There are also some general standards that everyone should always keep in mind
 * Low degree of code duplication
 * Low degree of coupling
 * High degree of cohesion
+* Remember that every commit should have a clear description and title!
 
 
 ## Branches explained

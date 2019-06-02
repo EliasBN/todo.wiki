@@ -42,5 +42,6 @@ If you want to contribute to our project, there are a few key principles to keep
 
 To make sure every submission to the project is somewhat similar, there are a few standards that must be abided by. 
 * Use some sort of JSLint. We recommend Prettier. 
-* 
+* If contributing to the frontend application, make sure to follow the react container pattern. This can be explored further with this article: https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0
+* Remember to include comments where they're needed. This could for example be any place where the codes purpose is not immediately obvious. 
 

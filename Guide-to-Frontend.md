@@ -13,8 +13,12 @@
 3. Install all dependencies using NPM
    `npm install`
 
-4. Run a local development server
+4. (If using our backend) add a proxy in package.json to http://localhost:8080. This ensures that you proxy the backend.
+
+5. Run a local development server
    `npm start`
+
+
 
 This is everything you need to do if you want to run the application. If you however want to also setup your application with "proper" Crud and database connectivity then you can follow the [backend-guide](https://github.com/EliasBN/todo/blob/elias/guides/backend.md).
 

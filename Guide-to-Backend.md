@@ -1,8 +1,8 @@
 # Getting started with the Node.js backend
 
 Prerequisites:   
-Postgres: https://www.postgresql.org/  
-Node: https://nodejs.org/en/
+- Postgres: https://www.postgresql.org/  
+- Node: https://nodejs.org/en/
 
 ## Building and running the Node backend locally
 

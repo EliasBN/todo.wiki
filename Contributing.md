@@ -41,6 +41,7 @@ The frontend branch is a whole other branch that is supposed to only contain the
 
 
 ## Issues
-If you find something in the code or functionality that is lacking, feel free to include this as an issue. These should be kept consise, but remember to include a good description including the steps required to reproduce the issue, if needed. 
+If you find something in the code or functionality that is lacking, feel free to include this as an issue. These should be kept consise, but remember to include a good description including the steps required to reproduce the issue, if needed.  
+You can find the issues [here](https://github.com/EliasBN/todo/issues) 
 
 

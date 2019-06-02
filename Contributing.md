@@ -40,5 +40,7 @@ The experimental branch is where new features that are not properly tested are a
 The frontend branch is a whole other branch that is supposed to only contain the current master branch version of a frontend.  So that one could make another version of the todo-list with another backend. This would become obsolute in the event that we move the two different applications to two different repos. 
 
 
+## Issues
+If you find something in the code or functionality that is lacking, feel free to include this as an issue. These should be kept consise, but remember to include a good description including the steps required to reproduce the issue, if needed. 
 
 

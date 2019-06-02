@@ -99,7 +99,3 @@ While software mentioned here is not mandatory, it can be a good starting point 
 
 You can of course use whatever IDE you want, but for our development we prefer using Visual Studio Code with the Prettier Extension installed. This keeeps all the code formatted the same, wich helps ensure code that is easy to read, even when written by new developers. Other than this there are some other standards that we try to keep. There are:
 
-- Her tenker jeg at vi kommer på noen gode prinsipper vi kan følge.
-- Hvis ikke kan dette bare fjernes
-
-# Write about how to change database?

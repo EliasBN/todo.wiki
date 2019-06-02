@@ -12,20 +12,6 @@ The development branch is the branch where new features and experimental builds 
 
 The frontend branch is a whole other branch that is supposed to only contain the current master branch version of a frontend.  So that one could make another version of the todo-list with another backend.
 
-# How to contribute
-
-If you want to contribute, you can make your own branch from our master/development/frontend branch and if your contribution is up to standard and approved from our current collaborators it will get through.
-
-## Standards
-
-There are standards that are expected to be followed when contributing to Todo. The reviewers are excpeted to follow and check that the submitted code follows these standards.
-
-* Class, method, variable names should be descriptive
-* Class names should use camel case, first letter capitalized (e.g. ClassName)
-* Low degree of code duplication
-* Low degree of coupling
-* High degree of cohesion
-
 
 
 

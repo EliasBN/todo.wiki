@@ -13,7 +13,7 @@
 3. Install all dependencies using NPM
    `npm install`
 
-4. (If using our backend) add a proxy in package.json to http://localhost:8080. This ensures that you proxy the backend.
+4. (If you are using our backend) add a proxy in package.json to http://localhost:8080. This ensures that you proxy the backend.
 
 5. Run a local development server
    `npm start`
